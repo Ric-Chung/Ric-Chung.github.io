@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
   <title>Privacy Policy — Personal Mail Screener</title>
   <style>
     :root { color-scheme: light dark; }
@@ -63,13 +64,22 @@
     </ul>
     <p>The App's code does not call Gmail API methods that send or compose email. It does not permanently delete messages. Although the granted scope may technically permit additional Gmail API actions, the App only uses the read/list and label-modification endpoints needed for the features described above.</p>
 
+    <h2>Data we collect</h2>
+    <ul>
+      <li>The email address of the Google account you connect, so the App can show which mailbox is being screened.</li>
+      <li>Google OAuth access and refresh tokens, stored in the macOS Keychain.</li>
+      <li>The Gmail messages and labels needed for screening: message headers, body content, attachment metadata, and label names.</li>
+      <li>Local review metadata such as subject, sender, score, reasons, and review status.</li>
+    </ul>
+    <p>We do not collect your Google password, contacts, Google Drive files, Google Calendar data, or any Google account settings.</p>
+
     <h2>How we use the information</h2>
     <ul>
       <li>To provide the App's screen-and-review features on your Mac.</li>
       <li>To display the connected mailbox and the reasons a message was flagged.</li>
       <li>To carry out a move to Spam only when you approve it.</li>
     </ul>
-    <p>We do not use Google user data for advertising, marketing, profiling, or resale. We do not sell Google user data. We do not use or transfer Google user data to train generalized AI or machine-learning models. We do not use third-party cloud AI services. The App may use Apple's on-device Intelligence features where available; those features process data on your Mac.</p>
+    <p>We do not use Google user data for advertising, marketing, profiling, or resale. We do not sell Google user data. We do not use or transfer Google user data to train generalized AI or machine-learning models. We do not use third-party cloud AI services. The App may use Apple's on-device Intelligence features where available; those features process data on your Mac. We use Google user data only to provide the App's screening and review features described in this policy.</p>
 
     <h2>Storage and retention</h2>
     <ul>
@@ -80,7 +90,7 @@
     </ul>
 
     <h2>Sharing</h2>
-    <p>We do not share Google user data with third parties, except when required by law. The App communicates directly with Google APIs to retrieve and modify messages. Google's processing of data is governed by Google's own privacy policy.</p>
+    <p>We do not share, sell, rent, or transfer Google user data to third parties, except when required by law. The App communicates directly with Google APIs to retrieve and modify messages. Google's processing of data is governed by Google's own privacy policy. We do not transfer Google user data internationally to any server operated by us; we do not operate such a server.</p>
 
     <h2>Your choices</h2>
     <ul>
@@ -88,6 +98,9 @@
       <li>You can remove local App data and Keychain items by deleting the App and its associated data.</li>
       <li>If you revoke access, the App can no longer scan that mailbox.</li>
     </ul>
+
+    <h2>Data deletion</h2>
+    <p>We do not keep a server copy of your Google user data. To delete your local data, remove the App and its associated Application Support folder and Keychain items, and revoke the App's access from your Google Account. If you need help, contact us at the email address below.</p>
 
     <h2>Limited Use</h2>
     <p>Personal Mail Screener's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
@@ -104,7 +117,7 @@
     <h2>Contact</h2>
     <p>If you have questions about this Privacy Policy or the App's handling of Google user data, contact <a href="mailto:rslchung1962@gmail.com">rslchung1962@gmail.com</a>.</p>
 
-    <p class="small">Personal Mail Screener is an independent project and is not affiliated with Google or Microsoft.</p>
+    <p class="small">Personal Mail Screener is an independent project and is not affiliated with Google or Microsoft. This website is a static informational page hosted on GitHub Pages; it does not use cookies, analytics, or tracking scripts. GitHub may process standard web server logs as the hosting provider.</p>
   </main>
 </body>
 </html>
