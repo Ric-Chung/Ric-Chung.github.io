@@ -76,17 +76,20 @@
     <h1>Personal Mail Screener</h1>
     <p class="lead">Sort the noise. Keep what matters.</p>
 
-    <p>Personal Mail Screener is a small macOS app that looks for suspicious and marketing email in your Gmail, Outlook/Hotmail and 126 mailboxes. It shows a review queue with the reasons for each candidate. <strong>Nothing moves until you approve it.</strong></p>
+    <p>Personal Mail Screener is a small macOS app that looks for suspicious and marketing email in your Gmail, Outlook/Hotmail and 126 mailboxes. It shows a review queue with the reasons for each candidate. <strong>Moves need your approval.</strong> You can also confirm a sender as <strong>Always junk</strong>: that moves that sender's current waiting messages and future messages on later scans. A manual one-time full Inbox scan can also check older messages; it only adds candidates for your review.</p>
 
     <h2>Purpose</h2>
-    <p>The purpose of Personal Mail Screener is to help you find suspicious and promotional messages across your mailboxes, review the reasons they were flagged, and move a message out of your Inbox only when you approve. It is a local macOS utility, not a cloud service.</p>
+    <p>The purpose of Personal Mail Screener is to help you find suspicious and promotional messages across your mailboxes, review the reasons they were flagged, and move a message out of your Inbox when you approve. A sender you explicitly confirm as Always junk has current waiting messages moved after confirmation and future messages moved automatically on later scans. It is a local macOS utility, not a cloud service.</p>
 
     <h2>What it does</h2>
     <ul>
-      <li>Reads the latest messages from the mailbox you connect.</li>
+      <li>Reads Inbox messages: the latest messages during normal scans, or all Inbox messages when you manually run the one-time full Inbox scan.</li>
+      <li>Scans on demand, when the app opens or the Mac wakes, and every 30 minutes while the app is open (auto-scan can be turned off).</li>
       <li>Runs local screening rules on your Mac, with optional on-device Apple Intelligence for ambiguous cases where available.</li>
-      <li>Shows a review queue; you choose Keep or Move to Junk/Spam.</li>
-      <li>Never sends email and never permanently deletes messages.</li>
+      <li>Shows a review queue; you choose Keep, Move to Junk/Spam, or Always junk.</li>
+      <li>Always junk is applied only after you confirm a warning. That confirmation moves the sender's current waiting messages, and later messages from that sender move automatically on future scans.</li>
+      <li>A manual one-time full Inbox scan adds candidates for review only; it does not move anything.</li>
+      <li>The app never sends email and never deletes messages. Messages moved to Junk/Spam remain subject to your mail provider's own retention policy.</li>
     </ul>
 
     <h2>Privacy by design</h2>
@@ -95,7 +98,7 @@
         <li>No advertising, no analytics, no telemetry and no third-party cloud AI.</li>
         <li>There is no Personal Mail Screener server for your mail. Screening runs on your Mac.</li>
         <li>Sign-in tokens are stored in the macOS Keychain; message content used for screening stays local.</li>
-        <li>You stay in control of every move. The app never deletes mail automatically.</li>
+        <li>You stay in control of moves. Automatic moves happen only for senders you confirmed as Always junk. The app never deletes mail; your mail provider may still apply its own Junk/Spam retention policy.</li>
       </ul>
     </div>
 
